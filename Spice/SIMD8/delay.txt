@@ -1,0 +1,6 @@
+design worst_measured_delay_ps input input_edge output
+base 941.131 a0 rise s7
+wide 1027.21 a0 rise s7
+split 662.46 a4 rise s7
+Q4a base_ps wide_ps delay_penalty_ps delay_penalty_pct
+550.594 636.541 85.9471 15.6099

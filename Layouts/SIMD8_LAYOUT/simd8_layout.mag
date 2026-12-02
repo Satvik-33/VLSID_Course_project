@@ -1,0 +1,123 @@
+magic
+tech scmos
+timestamp 1796188193
+<< metal4 >>
+rect 2223 153 2243 156
+rect 2240 129 2243 156
+rect 2240 129 2261 132
+rect 2616 139 2625 143
+rect 2621 97 2625 143
+rect 2622 97 2634 100
+rect 2257 159 2274 163
+rect 2270 159 2274 190
+rect 2630 839 2636 842
+rect 0 839 6 842
+rect 2630 755 2636 758
+rect 0 755 6 758
+rect 2630 657 2636 660
+rect 0 657 6 660
+rect 2630 559 2636 562
+rect 0 559 6 562
+rect 2630 475 2636 478
+rect 0 475 6 478
+rect 2630 377 2636 380
+rect 0 377 6 380
+rect 2630 279 2636 282
+rect 0 279 6 282
+rect 2630 181 2636 184
+rect 0 181 6 184
+rect 0 97 6 100
+rect 4850 783 4856 786
+rect 2220 783 2226 786
+rect 4850 629 4856 632
+rect 2220 629 2226 632
+rect 4850 475 4856 478
+rect 2220 475 2226 478
+rect 4850 307 4856 310
+rect 2220 307 2226 310
+rect 4850 153 4856 156
+rect 2220 153 2226 156
+<< metal5 >>
+rect 5 963 2641 969
+rect -4 912 20 978
+rect 2626 912 2650 978
+rect 2404 212 2410 969
+rect 5 -31 2641 -25
+rect -4 -40 20 26
+rect 2626 -40 2650 26
+rect 2404 -31 2410 88
+use cla4_comb lower
+timestamp 1796188193
+transform 1 0 0 0 1 0
+box 0 10 2226 927
+use cla4_comb upper
+timestamp 1796188193
+transform 1 0 2630 0 1 0
+box 0 10 2226 927
+use carry_gate gate
+timestamp 1796188193
+transform 1 0 2335 0 1 70
+box -78 12 286 148
+<< labels >>
+rlabel metal4 2623 118 2623 118 3 cin_int
+rlabel metal4 2272 187 2272 187 5 simd_mode
+port 18 n signal input
+rlabel metal5 8 966 8 966 7 VDD
+port 29 w power bidirectional
+rlabel metal5 8 -28 8 -28 7 VSS
+port 30 w ground bidirectional
+rlabel metal4 2632 840 2632 840 7 a7
+port 1 w signal input
+rlabel metal4 2 840 2 840 7 a3
+port 5 w signal input
+rlabel metal4 2632 756 2632 756 7 a6
+port 2 w signal input
+rlabel metal4 2 756 2 756 7 a2
+port 6 w signal input
+rlabel metal4 2632 658 2632 658 7 a5
+port 3 w signal input
+rlabel metal4 2 658 2 658 7 a1
+port 7 w signal input
+rlabel metal4 2632 560 2632 560 7 a4
+port 4 w signal input
+rlabel metal4 2 560 2 560 7 a0
+port 8 w signal input
+rlabel metal4 2632 476 2632 476 7 b7
+port 9 w signal input
+rlabel metal4 2 476 2 476 7 b3
+port 13 w signal input
+rlabel metal4 2632 378 2632 378 7 b6
+port 10 w signal input
+rlabel metal4 2 378 2 378 7 b2
+port 14 w signal input
+rlabel metal4 2632 280 2632 280 7 b5
+port 11 w signal input
+rlabel metal4 2 280 2 280 7 b1
+port 15 w signal input
+rlabel metal4 2632 182 2632 182 7 b4
+port 12 w signal input
+rlabel metal4 2 182 2 182 7 b0
+port 16 w signal input
+rlabel metal4 2 98 2 98 7 cin
+port 17 w signal input
+rlabel metal4 4854 784 4854 784 3 s7
+port 19 e signal output
+rlabel metal4 2224 784 2224 784 3 s3
+port 23 e signal output
+rlabel metal4 4854 630 4854 630 3 s6
+port 20 e signal output
+rlabel metal4 2224 630 2224 630 3 s2
+port 24 e signal output
+rlabel metal4 4854 476 4854 476 3 s5
+port 21 e signal output
+rlabel metal4 2224 476 2224 476 3 s1
+port 25 e signal output
+rlabel metal4 4854 308 4854 308 3 s4
+port 22 e signal output
+rlabel metal4 2224 308 2224 308 3 s0
+port 26 e signal output
+rlabel metal4 4854 154 4854 154 3 cout1
+port 27 e signal output
+rlabel metal4 2224 154 2224 154 3 cout0
+port 28 e signal output
+<< end >>

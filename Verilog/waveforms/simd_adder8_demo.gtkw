@@ -1,0 +1,19 @@
+[*] GTKWave save file
+[dumpfile] "D:/IIITH/UG2/VLSI/Course_project/Verilog_Reorganized/waveforms/simd_adder8_demo.vcd"
+[timestart] 0
+*-12.0 35000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+simd_demo.clk
+@22
+simd_demo.a[7:0]
+simd_demo.b[7:0]
+@28
+simd_demo.cin
+simd_demo.mode
+simd_demo.dut.mode_reg
+simd_demo.dut.cout_lo
+simd_demo.dut.cin_hi
+@22
+simd_demo.sum[7:0]
+@28
+simd_demo.cout[1:0]

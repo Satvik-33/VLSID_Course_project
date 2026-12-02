@@ -1,0 +1,113 @@
+magic
+tech scmos
+timestamp 1796188193
+<< metal1 >>
+rect 55 89 82 93
+rect 78 66 82 93
+rect 78 66 113 70
+rect 142 53 172 57
+rect 168 53 172 73
+rect 168 69 204 73
+rect -44 58 113 62
+rect -44 89 34 93
+rect 225 69 247 73
+rect 31 115 37 128
+rect 109 87 115 100
+rect 201 95 207 108
+rect 31 65 37 78
+rect 109 24 115 37
+rect 201 45 207 58
+<< m2contact >>
+rect -45 57 -39 63
+rect -45 88 -39 94
+rect 242 68 248 74
+rect 31 122 37 128
+rect 109 94 115 100
+rect 201 102 207 108
+rect 31 65 37 71
+rect 109 24 115 30
+rect 201 45 207 51
+<< metal2 >>
+rect -57 57 -39 63
+rect -57 88 -39 94
+rect 242 68 260 74
+rect 31 122 37 148
+rect 109 94 115 148
+rect 201 102 207 148
+rect 31 12 37 71
+rect 109 12 115 30
+rect 201 12 207 51
+<< m3contact >>
+rect -57 57 -51 63
+rect -57 88 -51 94
+rect 254 68 260 74
+rect 31 142 37 148
+rect 109 142 115 148
+rect 201 142 207 148
+rect 31 12 37 18
+rect 109 12 115 18
+rect 201 12 207 18
+<< metal3 >>
+rect -69 57 -51 63
+rect -69 88 -51 94
+rect 254 68 272 74
+rect 31 142 49 148
+rect 109 142 127 148
+rect 201 142 219 148
+rect 31 12 49 18
+rect 109 12 127 18
+rect 201 12 219 18
+<< m4contact >>
+rect -69 57 -63 63
+rect -69 88 -63 94
+rect 266 68 272 74
+rect 43 142 49 148
+rect 121 142 127 148
+rect 213 142 219 148
+rect 43 12 49 18
+rect 121 12 127 18
+rect 213 12 219 18
+<< metal4 >>
+rect -78 58 -64 62
+rect -78 89 -64 93
+rect 267 69 285 73
+rect 43 142 61 148
+rect 121 142 139 148
+rect 213 142 231 148
+rect 43 12 61 18
+rect 121 12 139 18
+rect 213 12 231 18
+<< m5contact >>
+rect 54 141 62 149
+rect 132 141 140 149
+rect 224 141 232 149
+rect 54 11 62 19
+rect 132 11 140 19
+rect 224 11 232 19
+<< metal5 >>
+rect 55 142 239 148
+rect 55 12 239 18
+use INV_1X mode_inv
+timestamp 1796188093
+transform 1 0 40 0 1 100
+box -10 -26 19 20
+use NAND2 nand
+timestamp 1796188093
+transform 1 0 125 0 1 73
+box -16 -41 21 19
+use INV_1X out_inv
+timestamp 1796188093
+transform 1 0 210 0 1 80
+box -10 -26 19 20
+<< labels >>
+rlabel metal4 -76 60 -76 60 7 cout0
+port 1 w signal input
+rlabel metal4 -76 91 -76 91 7 simd_mode
+port 2 w signal input
+rlabel metal4 283 71 283 71 3 cin_int
+port 3 e signal output
+rlabel metal5 66 145 66 145 5 VDD
+port 4 n power bidirectional
+rlabel metal5 66 15 66 15 7 VSS
+port 5 w ground bidirectional
+<< end >>

@@ -1,0 +1,17 @@
+[*] GTKWave save file
+[dumpfile] "D:/IIITH/UG2/VLSI/Course_project/Verilog_Reorganized/waveforms/cla4_demo.vcd"
+[timestart] 0
+*-12.0 45000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+cla_demo.clk
+@22
+cla_demo.a[3:0]
+cla_demo.b[3:0]
+@28
+cla_demo.cin
+cla_demo.dut.cin_reg
+@22
+cla_demo.dut.adder.carry[4:0]
+cla_demo.sum[3:0]
+@28
+cla_demo.cout
